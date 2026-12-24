@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料吃官网_黑料吃官网入口_黑料吃官网最新地址</title>
+<meta name="description" content="黑料吃官网品牌官方站点，聚合黑料吃官网入口、最新地址与实用解读，提供清晰导航、分区指南与常见问题说明，方便快速了解网站内容与使用方式。">
+<meta name="keywords" content="黑料吃官网,黑料吃官网入口,黑料吃官网最新地址">
+<meta property="og:title" content="黑料吃官网_黑料吃官网入口_黑料吃官网最新地址">
+<meta property="og:description" content="黑料吃官网品牌官方站点，聚合入口导航、最新地址与内容解读，帮助访客快速定位所需信息。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f5d62;
+    --brand-2:#3f8f8a;
+    --brand-3:#e8f3f1;
+    --accent:#c8723f;
+    --ink:#1c2b2d;
+    --ink-2:#41575a;
+    --line:#d6e3e1;
+    --bg:#f5f9f8;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(28,43,45,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.9vw + 13px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+  }
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+  .logo .dot{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  }
+  nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+  nav a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-2);font-size:.94rem;font-weight:600;
+  }
+  nav a:hover,nav a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+  nav a.active{background:var(--brand);color:#fff;}
+  .menu-btn{
+    display:none;background:var(--brand-3);border:1px solid var(--line);
+    color:var(--brand);font-size:1.15rem;border-radius:10px;padding:.35rem .7rem;cursor:pointer;
+  }
+  /* 主视觉 */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(63,143,138,.22),transparent 60%),
+      linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+    padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(1.6rem,4vw,3rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  .badge{
+    display:inline-block;background:var(--brand-3);color:var(--brand);
+    padding:.25rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;
+    border:1px solid var(--line);
+  }
+  h1{
+    font-size:clamp(1.9rem,4.2vw,3.1rem);
+    line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.5px;
+  }
+  h1 em{font-style:normal;color:var(--brand-2);}
+  .lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,98,.28);}
+  .btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+  .btn-ghost:hover{background:var(--brand-3);transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{
+    border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);background:#fff;
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center;}
+  .stat b{display:block;font-size:1.35rem;color:var(--brand);}
+  .stat span{font-size:.82rem;color:var(--ink-2);}
+  /* 通用 section */
+  section.block{padding:clamp(2rem,5vw,3.6rem) 0;}
+  .sec-head{margin-bottom:1.6rem;max-width:66ch;}
+  .sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.3rem 0 .5rem;letter-spacing:.4px;}
+  .sec-head p{color:var(--ink-2);margin:0;}
+  .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.1rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.25rem;box-shadow:0 2px 10px rgba(28,43,45,.04);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+  .card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand);}
+  .card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+  .card .ico{
+    width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-3);color:var(--brand);font-weight:800;margin-bottom:.6rem;
+  }
+  /* 搜索筛选 */
+  .tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+  .search-box{position:relative;flex:1 1 260px;min-width:220px;}
+  .search-box input{
+    width:100%;padding:.65rem 2.4rem .65rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#9db1ae;}
+  .search-box button{
+    position:absolute;right:.35rem;top:50%;transform:translateY(-50%);
+    border:none;background:var(--brand);color:#fff;border-radius:999px;
+    width:32px;height:32px;cursor:pointer;font-size:.9rem;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .tag{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.4rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .tag:hover{border-color:var(--brand-2);color:var(--brand);}
+  .tag.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .empty{
+    display:none;text-align:center;color:var(--ink-2);padding:1.6rem;
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+  .empty.show{display:block;}
+  /* 条目卡 */
+  .entry{
+    display:flex;flex-direction:column;gap:.55rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .entry:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .entry .meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-2);}
+  .chip{background:var(--brand-3);color:var(--brand);border-radius:999px;padding:.1rem .6rem;font-weight:700;}
+  .entry h3{margin:.1rem 0 0;font-size:1.05rem;}
+  .entry p{margin:0;color:var(--ink-2);font-size:.93rem;}
+  .entry-foot{display:flex;gap:.5rem;align-items:center;margin-top:.35rem;flex-wrap:wrap;}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.34rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+    transition:all .18s ease;
+  }
+  .mini:hover{border-color:var(--brand-2);color:var(--brand);}
+  .mini.liked{background:#fdeee5;color:var(--accent);border-color:#f0c9ae;}
+  .mini.saved{background:var(--brand-3);color:var(--brand);border-color:var(--brand-2);}
+  .hide{display:none !important;}
+  /* 图文并排 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+  .split img{border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow);}
+  .check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+  .check li{position:relative;padding-left:1.6rem;color:var(--ink-2);font-size:.95rem;}
+  .check li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+  }
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+    transition:border-color .2s ease;
+  }
+  details[open]{border-color:var(--brand-2);}
+  summary{
+    cursor:pointer;font-weight:700;font-size:.98rem;color:var(--ink);
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s ease;}
+  details[open] summary::after{content:"－";transform:rotate(180deg);}
+  details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem;}
+  /* 页脚 */
+  footer.site{
+    background:var(--ink);color:#cfe0de;padding:clamp(1.8rem,4vw,2.8rem) 0 1.2rem;margin-top:1rem;
+  }
+  footer.site a{color:#eaf3f2;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid h4{margin:0 0 .7rem;color:#fff;font-size:.98rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem;}
+  .foot-note{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+    font-size:.82rem;color:#9fb6b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+  /* 回到顶部 & toast */
+  .to-top{
+    position:fixed;right:1rem;bottom:1rem;z-index:60;
+    width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(47,93,98,.35);
+    opacity:0;pointer-events:none;transform:translateY(10px);
+    transition:all .25s ease;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:all .25s ease;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  /* 响应式 */
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-btn{display:block;}
+    nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(28,43,45,.08);
+    }
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.15rem;}
+    nav a{padding:.6rem .8rem;}
+    .hero-grid,.split{grid-template-columns:1fr;}
+    .g3,.g2{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="黑料吃官网首页">
+      <span class="dot">黑</span>黑料吃官网
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#guide">内容导航</a></li>
+        <li><a href="#entries">地址速查</a></li>
+        <li><a href="#value">使用要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方入口说明 · 2026 更新</span>
+        <h1>黑料吃官网：一份清晰的<em>入口导航与内容解读</em></h1>
+        <p class="lead">黑料吃官网把分散的信息重新梳理成可检索的分区：入口导航、最新地址、内容速查与常见问题，一屏之内即可判断下一步该往哪里走。页面不做夸张承诺，只把结构、路径与说明讲明白。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#entries">查看地址速查</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>内容分区</span></div>
+          <div class="stat"><b>2026</b><span>版本更新</span></div>
+          <div class="stat"><b>7×24</b><span>访问自检</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=70" alt="黑料吃官网入口导航示意配图：深色调网络节点与信息连线" loading="lazy" width="1200" height="760">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 内容导航 -->
+  <section class="block alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Navigation</span>
+        <h2>黑料吃官网入口的六类常见信息</h2>
+        <p>很多访客第一次接触黑料吃官网时，并不确定该先看什么。把信息按用途分类，能显著减少反复试错的时间。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>官方入口索引</h3>
+          <p>汇总对外公布的主入口与备用路径，标注发布与更新时间，便于确认当前可用状态，避免误入非官方页面。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>最新地址说明</h3>
+          <p>解释地址轮换的常见原因与识别方法，给出可自行核对的特征项，让判断不依赖单一来源。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>内容分区速览</h3>
+          <p>按主题划分展示模块，说明每个分区适合查阅什么内容，帮助新访客在几分钟内建立整体认知。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>访问体验建议</h3>
+          <p>针对不同设备与网络环境给出加载、缓存、浏览器选择等方面的实用建议，减少卡顿与异常跳转。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>信息核验方法</h3>
+          <p>提供三步核验法：看更新时间、看页面结构、看说明一致性，用于快速区分官方说明与二次转载。</p>
+        </article>
+        <article class="card">
+          <div class="ico">06</div>
+          <h3>问题反馈通道</h3>
+          <p>记录反馈时应包含的设备、时间与现象，便于快速定位问题，也方便后续获得针对性回复。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 地址速查：搜索 + 标签筛选 + 点赞收藏 -->
+  <section class="block" id="entries">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quick Lookup</span>
+        <h2>黑料吃官网最新地址速查表</h2>
+        <p>按主题筛选或直接输入关键词，快速定位所需条目。每条记录都标注类别与更新节奏，点击即可标记收藏，方便下次回看。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="q" style="position:absolute;left:-9999px">搜索黑料吃官网条目</label>
+          <input id="q" type="search" placeholder="输入关键词，如：入口 / 镜像 / 访问">
+          <button type="button" id="qBtn" aria-label="执行搜索">⌕</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按类别筛选">
+          <button class="tag on" data-tag="all">全部</button>
+          <button class="tag" data-tag="入口">入口</button>
+          <button class="tag" data-tag="地址">地址</button>
+          <button class="tag" data-tag="访问">访问</button>
+          <button class="tag" data-tag="说明">说明</button>
+        </div>
+      </div>
+
+      <div class="grid g2" id="entryList">
+        <article class="entry" data-tag="入口" data-key="主入口 官方 首页 指引">
+          <div class="meta"><span class="chip">入口</span><span>更新：2026-12-20</span></div>
+          <h3>主入口指引说明</h3>
+          <p>介绍主入口的页面特征与跳转逻辑，说明首次进入时的必要步骤与常见提示含义。</p>
+          <div class="entry-foot">
+            <button class="mini like" data-n="128">赞 128</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="entry" data-tag="地址" data-key="最新地址 备用 轮换 域名">
+          <div class="meta"><span class="chip">地址</span><span>更新：2026-12-18</span></div>
+          <h3>最新地址轮换说明</h3>
+          <p>解释地址为何会阶段性变化，以及如何通过官方说明页面确认当前有效地址，降低误判风险。</p>
+          <div class="entry-foot">
+            <button class="mini like" data-n="96">赞 96</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="entry" data-tag="访问" data-key="访问 加载 缓存 浏览器 网络">
+          <div class="meta"><span class="chip">访问</span><span>更新：2026-12-15</span></div>
+          <h3>加载缓慢的自查顺序</h3>
+          <p>从清理缓存、切换网络到更换浏览器，给出按成本从低到高的排查顺序，多数问题可在前三步解决。</p>
+          <div class="entry-foot">
+            <button class="mini like" data-n="74">赞 74</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="entry" data-tag="说明" data-key="说明 核验 更新时间 结构">
+          <div class="meta"><span class="chip">说明</span><span>更新：2026-12-12</span></div>
+          <h3>三步核验信息可信度</h3>
+          <p>先看页面是否写明更新日期，再看结构是否完整，最后比对多处说明是否一致，三步即可粗判来源。</p>
+          <div class="entry-foot">
+            <button class="mini like" data-n="61">赞 61</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="entry" data-tag="入口" data-key="入口 备用路径 导航 折叠菜单">
+          <div class="meta"><span class="chip">入口</span><span>更新：2026-12-08</span></div>
+          <h3>备用路径使用场景</h3>
+          <p>当主路径繁忙或提示异常时，备用路径可以作为过渡选择，但建议在访问恢复后重新回到主入口。</p>
+          <div class="entry-foot">
+            <button class="mini like" data-n="52">赞 52</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="entry" data-tag="访问" data-key="访问 移动端 适配 触屏">
+          <div class="meta"><span class="chip">访问</span><span>更新：2026-12-05</span></div>
+          <h3>移动端访问小贴士</h3>
+          <p>触屏设备的导航会自动折叠为菜单，建议使用系统自带浏览器或主流浏览器最新版以获得更稳定的显示。</p>
+          <div class="entry-foot">
+            <button class="mini like" data-n="45">赞 45</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的条目，换一个关键词或类别试试。</p>
+    </div>
+  </section>
+
+  <!-- 使用要点 -->
+  <section class="block alt" id="value">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Essentials</span>
+        <h2>把黑料吃官网的说明看懂，比记住地址更重要</h2>
+        <p style="color:var(--ink-2)">地址会变，阅读方式不会。掌握下面几点，即使后续页面结构调整，也能迅速找到需要的信息，并判断眼前的说明是否值得采信。</p>
+        <ul class="check">
+          <li>先确认时间：任何说明都应带有明确的更新日期，缺少时间的条目参考价值有限。</li>
+          <li>再看结构：完整页面通常具备导航、分区与页脚说明，结构残缺往往是二次拼凑。</li>
+          <li>注意一致性：同一事项在不同位置的说法应保持一致，出现矛盾时要谨慎对待。</li>
+          <li>保留原文：遇到关键说明可收藏或复制链接，便于后续比对版本差异。</li>
+          <li>反馈问题：发现显示异常时记录设备与时间，能显著提高问题定位效率。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="黑料吃官网使用要点配图：团队围坐查看页面并使用笔记本记录" loading="lazy" width="1000" height="700">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>围绕黑料吃官网入口的高频提问</h2>
+        <p>以下问题来自日常访问场景中反复出现的疑问，回答以可操作、可自查为原则。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黑料吃官网的入口为什么会出现变化？</summary>
+          <p>入口调整通常与访问负载、线路维护或页面版本更新有关。建议以官方说明页面的更新日期为准，不要仅凭聊天记录或旧截图判断当前地址。</p>
+        </details>
+        <details>
+          <summary>移动端打开后找不到导航怎么办？</summary>
+          <p>小屏幕下导航会折叠为菜单按钮，点击右上角的菜单图标即可展开全部页内链接。若按钮未显示，可尝试刷新页面或更换浏览器重试。</p>
+        </details>
+        <details>
+          <summary>搜索框没有结果，是我的输入有误吗？</summary>
+          <p>搜索会按条目标题与描述进行匹配，建议使用更短的关键词，例如“入口”或“访问”，并检查是否同时选中了某个类别标签限制了范围。</p>
+        </details>
+        <details>
+          <summary>怎样确认自己看到的是官方说明？</summary>
+          <p>可参考三步核验法：查看是否写明更新日期、页面结构是否完整、多处说明是否前后一致。同时留意页面是否包含清晰的导航与页脚说明。</p>
+        </details>
+        <details>
+          <summary>页面加载慢但其他站点正常，应该先做什么？</summary>
+          <p>优先清理浏览器缓存并刷新，其次切换网络环境，最后尝试更换浏览器。大多数情况下，前两步即可恢复正常的加载速度。</p>
+        </details>
+        <details>
+          <summary>遇到异常提示或显示错误如何反馈？</summary>
+          <p>记录发生时间、使用设备、浏览器名称与具体现象，并尽量截取屏幕内容，这些信息能让问题被更快地定位和复现。</p>
+        </details>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.94rem">还想进一步了解入口判断与地址核对，可以返回<a href="#entries">地址速查</a>区域，或用页面右下角按钮一键<a href="#top">回到顶部</a>重新浏览分区。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黑料吃官网</h4>
+        <p style="margin:0;color:#b8ccc9;font-size:.9rem;max-width:36ch">黑料吃官网以清晰的分区与说明为核心，帮助访客快速判断入口状态、查阅最新地址说明并掌握基本自检方法。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#guide">内容导航</a></li>
+          <li><a href="#entries">地址速查</a></li>
+          <li><a href="#value">使用要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关说明</h4>
+        <ul>
+          <li><a href="#entries">黑料吃官网入口</a></li>
+          <li><a href="#entries">黑料吃官网最新地址</a></li>
+          <li><a href="#value">访问自检建议</a></li>
+          <li><a href="#faq">信息核验方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 黑料吃官网 · 内容持续更新</span>
+      <span>页面说明以官网发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1800);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var q=document.getElementById('q');
+  var entries=[].slice.call(document.querySelectorAll('.entry'));
+  var tags=[].slice.call(document.querySelectorAll('.tag'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    entries.forEach(function(el){
+      var tagOk=activeTag==='all'||el.dataset.tag===activeTag;
+      var text=(el.dataset.key+' '+el.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      el.classList.toggle('hide',!ok);
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show',shown===0);
+  }
+  q.addEventListener('input',applyFilter);
+  document.getElementById('qBtn').addEventListener('click',function(){
+    applyFilter();
+    toast(q.value.trim()?'已按“'+q.value.trim()+'”筛选':'已显示全部条目');
+  });
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('on');});
+      t.classList.add('on');
+      activeTag=t.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.getElementById('entryList').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=parseInt(like.dataset.n,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        n=n-1;
+        like.textContent='赞 '+n;
+      }else{
+        like.classList.add('liked');
+        n=n+1;
+        like.textContent='赞 '+n;
+        toast('已点赞，感谢反馈');
+      }
+      like.dataset.n=n;
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'已收藏':'收藏';
+      toast(on?'已加入收藏，下次可回看':'已取消收藏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=[].slice.call(document.querySelectorAll('nav a'));
+  var sections=['top','guide','entries','value','faq'];
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(list){
+      list.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id=entry.target.id;
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料吃官网",
+  "alternateName":"黑料吃官网入口导航",
+  "description":"黑料吃官网品牌官方站点，聚合入口导航、最新地址说明与内容速查，帮助访客快速定位所需信息。",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料吃官网",
+    "description":"提供入口导航与内容解读的品牌页面"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
