@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果网站_芒果网站品牌官网_芒果网站影视资讯平台</title>
+<meta name="description" content="芒果网站品牌官网，聚合影视剧集、综艺现场与会员福利的实时资讯，提供流畅观看指南与内容解析，打造轻松愉快的追剧体验。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --mango:#F26A1B;
+  --mango-deep:#D24F06;
+  --teal:#0E6A6E;
+  --ink:#1B1F26;
+  --muted:#5C6470;
+  --bg:#F5F7FA;
+  --card:#FFFFFF;
+  --line:#E3E8EF;
+  --radius:16px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1160px;margin:0 auto;
+  padding:.75rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  color:var(--mango-deep);
+  display:flex;align-items:center;gap:.45rem;
+  flex-shrink:0;
+}
+.logo-mark{
+  width:1.7rem;height:1.7rem;border-radius:50% 50% 50% 8px;
+  background:linear-gradient(135deg,var(--mango),#FFB148);
+  display:inline-block;
+  box-shadow:0 4px 12px rgba(242,106,27,.35);
+}
+.nav-list{
+  display:flex;gap:.3rem;margin-left:auto;align-items:center;
+}
+.nav-list a{
+  padding:.5rem .85rem;border-radius:999px;
+  font-size:.95rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{
+  background:#FFF1E6;color:var(--mango-deep);outline:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border-radius:12px;
+  background:#FFF1E6;color:var(--mango-deep);
+  font-size:1.3rem;line-height:1;
+}
+.search-box{
+  display:flex;align-items:center;
+  background:#F0F3F8;border-radius:999px;
+  padding:.15rem .35rem .15rem .9rem;
+  border:1px solid transparent;
+  transition:border-color .25s;
+}
+.search-box:focus-within{border-color:var(--mango)}
+.search-box input{
+  border:none;background:none;outline:none;
+  font-size:.9rem;padding:.4rem 0;width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  width:32px;height:32px;border-radius:50%;
+  background:var(--mango);color:#fff;font-size:.85rem;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0E4448 0%,#0E6A6E 45%,#F26A1B 130%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:1160px;margin:0 auto;
+  padding:4.2rem 1.2rem 4rem;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.6rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;padding:.3rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.16);
+  font-size:.82rem;letter-spacing:.06em;
+  border:1px solid rgba(255,255,255,.3);
+}
+.hero h1{
+  font-size:clamp(1.8rem,4vw,2.75rem);
+  line-height:1.3;margin:1rem 0 .9rem;
+  font-weight:800;
+}
+.hero p{
+  font-size:1.02rem;color:rgba(255,255,255,.88);
+  max-width:34rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.78rem 1.6rem;border-radius:999px;
+  font-size:.96rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--mango);color:#fff;box-shadow:0 10px 24px rgba(242,106,27,.4)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);background:var(--mango-deep)}
+.btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);
+  transform:rotate(-1.4deg);
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(14,20,26,.72);backdrop-filter:blur(6px);
+  padding:.55rem 1rem;border-radius:12px;font-size:.82rem;
+  letter-spacing:.03em;
+}
+
+/* Container & Section */
+.container{max-width:1160px;margin:0 auto;padding:0 1.2rem}
+.section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--mango-deep);font-size:.82rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);
+  margin:.5rem 0 .7rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);font-size:.97rem}
+
+/* Filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tab{
+  padding:.45rem 1.1rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);
+  font-size:.9rem;color:var(--muted);
+  transition:all .22s;
+}
+.tab:hover{border-color:var(--mango);color:var(--mango-deep)}
+.tab.active{background:var(--mango);border-color:var(--mango);color:#fff;font-weight:600}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);
+  overflow:hidden;border:1px solid var(--line);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);
+  box-shadow:0 18px 40px rgba(27,31,38,.12);
+  border-color:#FFD3B3;
+}
+.card-media{position:relative;overflow:hidden;background:#E9EDF3}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-chip{
+  position:absolute;top:.8rem;left:.8rem;
+  background:rgba(242,106,27,.94);color:#fff;
+  font-size:.74rem;padding:.22rem .7rem;border-radius:999px;
+  letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;line-height:1.5;margin-bottom:.5rem}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{
+  display:flex;align-items:center;gap:.8rem;
+  margin-top:1rem;padding-top:.85rem;
+  border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--muted);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.3rem .75rem;border-radius:999px;
+  background:#FFF4EC;color:var(--mango-deep);
+  font-size:.82rem;font-weight:600;transition:background .2s,transform .2s;
+}
+.like-btn:hover{background:#FFE3CE}
+.like-btn.liked{background:var(--mango);color:#fff}
+.fav-btn{margin-left:auto;color:var(--muted);font-size:.82rem}
+.fav-btn:hover{color:var(--mango-deep)}
+.fav-btn.saved{color:var(--mango-deep);font-weight:700}
+
+/* Feature strip */
+.feature-strip{
+  background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.feature-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+  padding:2.4rem 0;
+}
+.feature-item h3{font-size:1rem;margin-bottom:.35rem}
+.feature-item p{font-size:.88rem;color:var(--muted)}
+.feature-num{
+  font-size:1.5rem;font-weight:800;color:var(--mango);
+  display:block;margin-bottom:.3rem;
+}
+
+/* Article list */
+.article-list{display:flex;flex-direction:column;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1.3rem;display:flex;gap:1.1rem;align-items:flex-start;
+  transition:border-color .25s,box-shadow .25s;
+}
+.article:hover{border-color:#FFD3B3;box-shadow:0 10px 26px rgba(27,31,38,.08)}
+.article-index{
+  flex-shrink:0;width:2.2rem;height:2.2rem;border-radius:10px;
+  background:#FFF1E6;color:var(--mango-deep);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.95rem;
+}
+.article h3{font-size:1rem;margin-bottom:.3rem}
+.article p{font-size:.88rem;color:var(--muted)}
+.article time{font-size:.78rem;color:#8A93A0;display:block;margin-top:.4rem}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.8rem}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);
+  transition:background .2s;
+}
+.faq-q:hover{background:#FFF8F2}
+.faq-q .icon{
+  flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;
+  background:#FFF1E6;color:var(--mango-deep);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;transition:transform .3s;
+}
+.faq.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;
+  padding:0 1.2rem;font-size:.9rem;color:var(--muted);
+}
+.faq.open .faq-a{max-height:14rem;padding:0 1.2rem 1.15rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(115deg,#0E6A6E,#14807F 60%,#F26A1B 145%);
+  color:#fff;border-radius:22px;
+  padding:2.6rem 2rem;text-align:center;
+  margin:0 auto;max-width:1160px;
+}
+.cta-band h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.88);max-width:38rem;margin:0 auto 1.6rem;font-size:.95rem}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem}
+.btn-light{background:#fff;color:var(--teal)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;
+  border-radius:999px;font-size:.88rem;z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#12232A;color:#C7D2D8;padding:3rem 0 1.6rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:2}
+.site-footer a:hover{color:#FFB07A}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;
+  padding-top:1.1rem;font-size:.8rem;color:#8695A0;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--mango);color:#fff;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 24px rgba(242,106,27,.45);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 1.2rem}
+  .hero-visual{transform:none;order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;align-items:center;justify-content:center}
+  .nav-list{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.6rem .9rem 1rem;
+    display:none;box-shadow:0 16px 32px rgba(27,31,38,.12);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.8rem .9rem;border-radius:10px}
+  .search-box{margin-top:.6rem;width:100%}
+  .search-box input{width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr;gap:1.6rem}
+  .section{padding:2.6rem 0}
+  .cta-band{padding:2rem 1.2rem;border-radius:0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .article{padding:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true"></span>芒果网站</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav>
+      <ul class="nav-list" id="navList">
+        <li><a href="#shows">热播推荐</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">平台资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+        <li>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="搜索剧集 / 综艺" aria-label="搜索芒果网站内容">
+            <button type="button" id="searchBtn" aria-label="执行搜索">🔍</button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">芒果网站 · 影视内容聚合平台</span>
+        <h1>芒果网站，把好剧与好综艺装进你的日常</h1>
+        <p>芒果网站聚焦剧集、综艺与短视频内容的实时资讯，用清晰的片单、可靠的观看指南和轻量的交互体验，帮助观众在碎片时间里迅速找到值得打开的那一部。</p>
+        <div class="hero-actions">
+          <a href="#shows" class="btn btn-primary">浏览本期片单</a>
+          <a href="#guide" class="btn btn-ghost">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="芒果网站推荐片单中的家庭影院观影场景" loading="lazy">
+        <figcaption class="hero-badge">本期精选 · 12 部剧集 · 6 档综艺</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature-strip">
+    <div class="container">
+      <div class="feature-grid">
+        <div class="feature-item">
+          <span class="feature-num">320+</span>
+          <h3>剧集内容归档</h3>
+          <p>芒果网站按题材、年份与热度整理剧集资料，方便快速查阅。</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">48h</span>
+          <h3>资讯更新频率</h3>
+          <p>新片上线、定档消息与花絮内容，通常在两日内完成整理发布。</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">6 类</span>
+          <h3>综艺主题分区</h3>
+          <p>音乐、喜剧、旅行、竞技、访谈与生活观察，分区清晰不迷路。</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">4.8</span>
+          <h3>观众口碑综合分</h3>
+          <p>来自站内评分与评论情感的加权结果，供观众参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="shows">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Mango Selection</span>
+        <h2>芒果网站本期热播推荐</h2>
+        <p>从都市情感剧到户外竞技综艺，本期片单聚焦高讨论度内容。点击标签筛选你关心的类型，也可以为喜欢的作品点个赞、加入收藏。</p>
+      </div>
+
+      <div class="tabs" id="tabs" role="tablist" aria-label="内容类型筛选">
+        <button class="tab active" data-cat="all" type="button">全部</button>
+        <button class="tab" data-cat="drama" type="button">剧集</button>
+        <button class="tab" data-cat="variety" type="button">综艺</button>
+        <button class="tab" data-cat="doc" type="button">纪录片</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="drama">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="芒果网站剧集《暗夜航线》的都市夜景海报" loading="lazy">
+            <span class="card-chip">都市剧</span>
+          </div>
+          <div class="card-body">
+            <h3>暗夜航线</h3>
+            <p>以港城航运集团为背景的都市情感剧，讲述两代接班人在危机中重新理解责任与信任，节奏紧凑，台词克制。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="1286">♥ <span>1286</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="芒果网站综艺《出发吧！周末》的户外舞台现场" loading="lazy">
+            <span class="card-chip">户外综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>出发吧！周末</h3>
+            <p>六位嘉宾用两天时间完成一座小城的探索任务，剪辑轻快，剧本感弱，是芒果网站近期口碑上升最快的一档综艺。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="964">♥ <span>964</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="芒果网站纪录片《山海之间》拍摄的山林晨雾画面" loading="lazy">
+            <span class="card-chip">自然纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>航拍与水下摄影结合的自然纪录片，记录沿海湿地一年四季的生态变化，画面质感在同类作品中表现突出。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="741">♥ <span>741</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="芒果网站剧集《春光慢半拍》的春日通勤街景" loading="lazy">
+            <span class="card-chip">治愈爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>春光慢半拍</h3>
+            <p>以城市咖啡馆为舞台的轻爱情剧，讲述两位节奏完全不同的年轻人如何学会把生活放慢一点，适合周末连看。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="1105">♥ <span>1105</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=800&q=70" alt="芒果网站音乐综艺《声场改造计划》的录音棚现场" loading="lazy">
+            <span class="card-chip">音乐综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>声场改造计划</h3>
+            <p>让街头歌手进入专业录音棚重制自己作品，一集一首歌，附完整创作花絮，音乐类观众讨论度持续走高。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="873">♥ <span>873</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="芒果网站纪录片《手艺人的一天》拍摄的木工工作室" loading="lazy">
+            <span class="card-chip">人文纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人的一天</h3>
+            <p>跟随六位传统手艺人的日常，从清晨备料到收工记账，用纪录片方式呈现手艺背后的时间成本与坚持。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="598">♥ <span>598</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>芒果网站观看指南与内容解析</h2>
+        <p>好内容需要合适的打开方式。下面这份说明围绕清晰度选择、观看时段与内容节奏安排展开，帮助你在不同设备上获得稳定体验。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card" style="border:none;background:var(--bg)">
+          <div class="card-body">
+            <h3>设备与清晰度如何取舍</h3>
+            <p>手机端建议位自适应，公共网络环境下选择标准清晰度更稳定；家用电视与投屏场景可开启高码率模式，配合稳定的宽带连接，画面细节和暗部层次会更完整。芒果网站的片单页已标注每部作品的画幅比例，方便提前判断投屏效果。</p>
+          </div>
+        </div>
+        <div class="card" style="border:none;background:var(--bg)">
+          <div class="card-body">
+            <h3>追更节奏与单集时长</h3>
+            <p>都市剧多为 45 分钟单集，适合工作日通勤碎片时间分两次看完；综艺单集较长，建议整段观看以保留任务连续感；纪录片单集独立性强，可以按兴趣跳看。芒果网站在每张卡片上提供节奏标签，减少选择成本。</p>
+          </div>
+        </div>
+        <div class="card" style="border:none;background:var(--bg)">
+          <div class="card-body">
+            <h3>片单之外的信息补充</h3>
+            <p>除了剧情简介，芒果网站还整理了主创访谈摘要、拍摄地信息与配乐清单，让观众在观看前后都能延伸了解。这些内容均以短段落形式呈现，方便边看边查。</p>
+          </div>
+        </div>
+        <div class="card" style="border:none;background:var(--bg)">
+          <div class="card-body">
+            <h3>如何建立自己的收藏清单</h3>
+            <p>在推荐区点击“收藏”即可将作品加入个人清单，按钮会即时切换状态并保留在本地。对于还在犹豫的内容，可以先点赞记录，等更新到关键集数再决定是否完整追看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform News</span>
+        <h2>芒果网站平台资讯速览</h2>
+        <p>围绕定档、热播、幕后与平台活动，只保留有信息量的短消息，读到标题即可判断是否展开。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <span class="article-index">01</span>
+          <div>
+            <h3>冬季档期公布，五部剧集确认上线顺序</h3>
+            <p>芒果网站整理的新一期片单显示，都市、悬疑与轻喜剧三条内容线将依次登场，其中两部为平台联合出品，制作规格较前期有所提升。</p>
+            <time datetime="2026-12-22">2026年12月22日</time>
+          </div>
+        </article>
+        <article class="article">
+          <span class="article-index">02</span>
+          <div>
+            <h3>户外综艺回归，第二季拍摄地选在滨海小城</h3>
+            <p>节目组透露本季将减少室内环节，把更多时间留给当地居民互动与手作体验，芒果网站已同步上线拍摄地相关的看点摘要。</p>
+            <time datetime="2026-12-19">2026年12月19日</time>
+          </div>
+        </article>
+        <article class="article">
+          <span class="article-index">03</span>
+          <div>
+            <h3>纪录片单元扩容，新增手艺与生态两类主题</h3>
+            <p>平台内容团队表示，纪录片将保持单集独立结构，并在片尾增加制作手记，方便观众理解镜头背后的取舍。</p>
+            <time datetime="2026-12-15">2026年12月15日</time>
+          </div>
+        </article>
+        <article class="article">
+          <span class="article-index">04</span>
+          <div>
+            <h3>配乐清单功能上线，支持按曲目回看片段</h3>
+            <p>观众可以在剧集页面查看完整配乐表，并定位到对应片段。芒果网站的编辑团队将为热门内容持续补充曲目信息。</p>
+            <time datetime="2026-12-10">2026年12月10日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于芒果网站的常见问题</h2>
+        <p>以下是观众提问频率较高的几个问题，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">芒果网站的内容多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片单与资讯通常每两日更新一次，热门剧集的定档与花絮消息会优先处理。节假日期间，编辑团队会保持基础更新节奏。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会同步到其他设备吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前版本中，收藏与点赞状态保存在本地浏览器，更换设备后需重新标记。后续版本会评估账号同步方案。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈内容错误或推荐缺失的作品？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的联系邮箱提交说明，建议写明作品名称与具体问题位置，编辑团队一般在三个工作日内完成核对。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">芒果网站的片单是否包含完整剧透？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐卡片与资讯条目均控制在无关键剧情透露的范围内，仅做题材与看点说明，方便未观看的观众放心浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" style="padding-top:0">
+    <div class="cta-band">
+      <h2>订阅芒果网站片单，每周少花时间做选择</h2>
+      <p>留下邮箱，我们会在每周五推送一份精简片单与三条值得关注的资讯，均为原创整理，可随时退订。</p>
+      <div class="cta-actions">
+        <button class="btn btn-light" type="button" id="joinBtn">获取每周片单</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>芒果网站</h3>
+        <p>芒果网站是一个聚焦剧集与综艺的内容聚合与资讯平台，坚持轻量、可靠、信息密度适中的编辑原则，服务每一位愿意花时间看内容的人。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#shows">热播推荐</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">平台资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>都市剧集解读</li>
+          <li>户外综艺观察</li>
+          <li>自然纪录片推荐</li>
+          <li>人文手艺纪录</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@mangowangzhan.example</li>
+          <li>内容纠错：feedback@mangowangzhan.example</li>
+          <li>更新日：2026年12月24日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 芒果网站 · 保留所有权利</span>
+      <span>站内评分与资讯均为编辑整理，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navList.classList.remove('open');
+      navToggle.textContent='☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var tabs=document.getElementById('tabs'),cards=document.querySelectorAll('#cardGrid .card');
+  tabs.addEventListener('click',function(e){
+    var btn=e.target.closest('.tab');
+    if(!btn)return;
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active');});
+    btn.classList.add('active');
+    var cat=btn.dataset.cat;
+    cards.forEach(function(c){
+      c.style.display=(cat==='all'||c.dataset.cat===cat)?'':'none';
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput=document.getElementById('searchInput'),searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var kw=searchInput.value.trim().toLowerCase();
+    if(!kw){toast('请输入搜索关键词');cards.forEach(function(c){c.style.display='';});return;}
+    var count=0;
+    cards.forEach(function(c){
+      var text=c.textContent.toLowerCase();
+      var hit=text.indexOf(kw)>-1;
+      c.style.display=hit?'':'none';
+      if(hit)count++;
+    });
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active');});
+    document.querySelector('.tab[data-cat="all"]').classList.add('active');
+    toast(count?('找到 '+count+' 条相关片单'):'暂无匹配内容，换个关键词试试');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var span=btn.querySelector('span');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+        toast('点赞成功，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        toast('已从收藏列表移除');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        toast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅 / 分享 */
+  document.getElementById('joinBtn').addEventListener('click',function(){toast('已记录订阅意向，每周片单将发送至你的邮箱');});
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，快去分享吧');}).catch(function(){toast('请手动复制地址栏链接分享');});
+    }else{
+      toast('请手动复制地址栏链接分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"芒果网站",
+  "url":"https://mangowangzhan.example/",
+  "description":"芒果网站品牌官网，聚合影视剧集、综艺现场与会员福利的实时资讯，提供流畅观看指南与内容解析。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://mangowangzhan.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"芒果网站",
+    "logo":{
+      "@type":"ImageObject",
+      "url":"https://mangowangzhan.example/logo.png"
+    }
+  }
+}
+</script>
+</body>
+</html>
